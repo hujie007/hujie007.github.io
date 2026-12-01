@@ -30,9 +30,9 @@ def main():
     if parsed_url.scheme!='https' or not parsed_url.netloc or parsed_url.query or parsed_url.fragment:raise ValueError('site.yml: site_url must be an absolute HTTPS website URL without a query or fragment.')
     if not site.get('home_title'):raise ValueError('site.yml: home_title is required.')
     if not re.fullmatch(r'#[0-9a-fA-F]{6}',site.get('accent_color','')):raise ValueError('site.yml: accent_color must be a six-digit hex color.')
-    for field in ['name','email','portrait','cv','description','updated']:
+    for field in ['name','email','portrait','description','updated']:
         if not site.get(field):raise ValueError(f'site.yml: {field} is required.')
-    for field in ['portrait','cv']:
+    for field in ['portrait']:
         if not (ROOT/site[field]).is_file():raise ValueError(f'site.yml: missing {field} file: {site[field]}')
     areas=load('data/research.yml')
     if not isinstance(areas,list) or len(areas)!=3:raise ValueError('data/research.yml must define three research areas.')

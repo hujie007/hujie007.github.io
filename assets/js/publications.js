@@ -87,7 +87,7 @@ if (citationDialog) {
       download.href = bibliographyUrl; download.download = `hu-${paper.year}-${paper.id}.bib`;
       citationDialog.showModal();
     } catch {
-      document.querySelector('#citation-text').textContent = 'Citation could not be loaded. Please consult the downloadable CV.';
+      document.querySelector('#citation-text').textContent = 'Citation could not be loaded. Please refer to the publication details.';
       citationDialog.showModal();
     }
   }));

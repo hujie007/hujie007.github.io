@@ -1,6 +1,6 @@
 # Jie Hu — Academic Website
 
-Source code for [Jie Hu's academic website](https://hujie007.github.io/). The site uses a sidebar profile and a main content column, with a home-page news feed and three research areas, each with its own publication list. It includes responsive layouts, readable typography, publication search, BibTeX downloads, and links to the CV and profile photo.
+Source code for [Jie Hu's academic website](https://hujie007.github.io/). The site uses a sidebar profile and a main content column, with a home-page news feed and three research areas, each with its own publication list. It includes responsive layouts, readable typography, publication search, BibTeX downloads, and a profile photo.
 
 Content is maintained in Markdown and YAML. Routine updates do not require editing HTML or installing Ruby. Changes committed to `main` are built and published automatically through GitHub Actions.
 
@@ -29,7 +29,6 @@ Content is maintained in Markdown and YAML. Routine updates do not require editi
 | Teaching and education | `content/teaching.md` |
 | Talks and conferences | `content/talks.md` |
 | Software and code links | `data/software.yml` |
-| CV | Replace `assets/pdf/Jie_Hu_CV.pdf`, keeping the same filename |
 | Profile photo | Replace `assets/img/jie-hu.jpg`, keeping the same filename |
 | Accent color | `accent_color` in `site.yml` |
 | Fonts, spacing, and layout | `assets/css/jie-hu.css` |
@@ -96,9 +95,8 @@ Add new entries at the top of `data/news.yml`. Include `date`, `category` (`Acce
   url: 'publications/#paper-29'
 ```
 
-## Updating the CV, Photo, and Profile Settings
+## Updating the Photo and Profile Settings
 
-- **CV:** Replace `assets/pdf/Jie_Hu_CV.pdf` with the new PDF, keeping the same path and filename.
 - **Photo:** Replace `assets/img/jie-hu.jpg` with a new JPG. To use a PNG instead, also update the `portrait` path in `site.yml`.
 - **Job market notice:** Set `job_market: false` in `site.yml` to hide the notice.
 - **Accent color:** Change `accent_color` to a six-digit hex color such as `'#416b91'`. Keep the quotes and `#`.

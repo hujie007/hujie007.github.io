@@ -125,13 +125,13 @@
   title: Identifying Causal Effects of Multiple Treatments on Multiple Outcomes in the Presence of Unmeasured Confounding
   authors: Wenjie Hu†, Jie Hu†, Yong Chen*
   year: 2026
-  venue: "Journal of the Royal Statistical Society: Series B"
-  status: Under revision
+  venue: ""
+  status: Working papers
   topic: Causal inference
   selected: false
   url: null
   code: null
-  detail: Invited revision
+  detail: Submitted
   areas:
   - inference
 - id: 11

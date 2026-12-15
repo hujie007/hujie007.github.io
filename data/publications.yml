@@ -111,7 +111,7 @@
 - id: 9
   title: Fast Estimation for Large-Scale Data via Optimal Subsampling and One-Step Polishing
   authors: Jie Hu†, Jianmin Chen†, Yiwen Lu, Yudong Wang, Yong Chen*
-  year: 2025
+  year: 2026
   venue: "INFORMS Journal on Computing"
   status: Under revision
   topic: Efficient inference
@@ -137,7 +137,7 @@
 - id: 11
   title: Targeted Learning via Probabilistic Subpopulation Matching
   authors: Xiaokang Liu†, Jie Hu†, Naiming Jing, Yang Ning, Cheng Yong Tang, Runze Li, Yong Chen*
-  year: 2025
+  year: 2026
   venue: "Journal of the American Statistical Association, Applications & Case Studies"
   status: Under revision
   topic: Transfer learning
@@ -163,7 +163,7 @@
 - id: 13
   title: 'Beyond P-values: A Multi-Metric Framework for Robust Feature Selection and Predictive Modeling'
   authors: Raelynn Chen, Attri Ghosh, Jie Hu, Yong Chen, Jason H. Moore, Ruowang Li*
-  year: 2025
+  year: 2026
   venue: "Patterns"
   status: Under revision
   topic: Efficient inference
@@ -176,7 +176,7 @@
 - id: 14
   title: 'Targeting Underrepresented Minorities: A Privacy-Preserving Transfer Learning Approach'
   authors: Tingyin Wang, Jie Hu, Yudong Wang, Yong Chen*
-  year: 2025
+  year: 2026
   venue: "Journal of Machine Learning Research"
   status: Under revision
   topic: Transfer learning
@@ -191,7 +191,7 @@
     Aggregation for Real-World Inference in Survival'
   authors: Tingyin Wang, Yuqing Lei, Lu Li, Yudong Wang, Huilin Tang, Siqi Chen, Bingyu Zhang, Yue Wu, Jie Hu, Huiyuan
     Wang, Anastassia Amaro, Jingmei Qiu, Yiwen Lu, Yong Chen*
-  year: 2025
+  year: 2026
   venue: "npj Metabolic Health and Disease"
   status: Under revision
   topic: Federated learning

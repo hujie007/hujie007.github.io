@@ -231,13 +231,14 @@
   title: Low-Complexity Adjustment for Transfer Learning in Nonparametric Regression
   authors: Yue Wu, Jie Hu, Runze Li, Yong Chen*
   year: 2026
-  venue: ''
-  status: Working papers
+  venue: "Journal of the American Statistical Association, Theory and Methods"
+  venue_abbr: JASA
+  status: Under revision
   topic: Transfer learning
   selected: false
   url: null
   code: null
-  detail: Under review
+  detail: Major revision
   areas:
   - transfer
 - id: 19

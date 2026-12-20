@@ -8,9 +8,9 @@
   status: Published & accepted
   topic: Transfer learning
   selected: true
-  url: null
+  url: https://doi.org/10.1093/jrsssb/qkag152
   code: https://github.com/Penncil/Targeted-IFS
-  detail: In press
+  detail: qkag152
   areas:
   - transfer
 - id: 2
